@@ -2,12 +2,17 @@
 
 4-line text becomes 2 lines.
 
-![Screenshot 2025-06-26 19-34-39](https://github.com/user-attachments/assets/07769d45-5a8f-4f12-a528-005c63832905)
+![Screenshot 2025-06-26 20-10-37](https://github.com/user-attachments/assets/b4193e4c-4e3b-4b3f-8884-e375bfc5f139)
+
 
 **config.yaml:**
 ```yaml
 steps:
   - type: ppt
+
+  # Select 38pt and bigger texts so that the title is excluded.
+  - type: jmespath
+    filter: shapes[?text_frame.text_range.font.size>=`38`]
 
   - type: linebreak
     split_long_line: 38
