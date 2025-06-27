@@ -1,8 +1,8 @@
 ### Adjusting line breaks in Japanese
 
-4-line text becomes 2 lines.
+![Ja lyrics example](https://github.com/user-attachments/assets/beee0eb9-dcbf-4f05-8a6c-b7d4a23bc437)
+![Ja bible verse example](https://github.com/user-attachments/assets/c1df6d30-9481-40c3-ba8e-9ee51e984d59)
 
-![Screenshot 2025-06-26 20-10-37](https://github.com/user-attachments/assets/b4193e4c-4e3b-4b3f-8884-e375bfc5f139)
 
 
 **config.yaml:**
